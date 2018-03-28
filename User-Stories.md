@@ -1,4 +1,5 @@
-## High Lonesome 100: Trail Runner Tracker
+# Trail Tracker
+## High Lonesome 100:
 
 ### User Story
 #### 1. As a Race Director, I need to be able to add trail runners to the roster so I can account for all the participants and their needs.
