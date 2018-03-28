@@ -1,87 +1,133 @@
 ## High Lonesome 100: Trail Runner Tracker
 
 ### User Story
-#### 1. As a kitchen staff, I would like to be informed as to when an order is up and what that order is so I can complete the order in a timely fashion.
+#### 1. As a Race Director, I need to be able to add trail runners to the roster so I can account for all the participants and their needs.
 
 > #### Task
-> * [ ] Once an order is taken the kitchen staff is alerted with the item or items needed for that order for fulfillment.
-> * [ ] Check box that indicates special needs like food allergies or assistance of any kind.
+> * [ ] Form to add trail runners.
+> * [ ] Show list of trail runners after adding them.
 >
 > #### Acceptance criteria
-> + When an order is taken that order shows up for kitchen staff to be completed
-> + Warning box is visible if any special needs are associated with meal/order
+> + Name, BiB, medical fields not left blank
+> + Runners added to list after submiting form
 
-#### 2. As a kitchen staff, I can see what orders are done and if done in a timely manner so the customer can be satisfied.
+#### 2. As a Race Director, I need to be able to remove racers from the roster so I can account for all the participants that drop from the race.
 
 > #### Task
-> * [ ] As orders are completed the kitchen staff is alerted to what orders are done and still show what orders are next to be done.
-> * [ ] As kitchen staff complete orders the wait staff is alerted to what order is ready for pick-up.
+> * [ ] Delete trail runner info from roster
 >
 > #### Acceptance criteria
-> + As orders are completed the item is removed and put into a done category
-> + As an order is added to the done category the same order is placed on a list of orders to be picked-up
+> + Once deleted runner is removed from the list.
 
-#### 3. As a wait staff, I would like to be able to see when an order is complete so I don't leave the customer waiting unnecessarily.
+#### 3. As a Central Communications, I need access to the roster of active racers so I can account for all the participants.
 
 > #### Task
-> * [ ] Indicator to wait for staff on what order is complete and ready for pick up.
-> * [ ] Check box that indicates special needs like food allergies or assistance of any kind.
+> * [ ] Show a list of runners currently started the course
 >
 > #### Acceptance criteria
-> + Table on monitor lights up when that order is ready for pick up.
-> + Warning box is visisble if any special needs are associated with meal/order
+> + Once a runner starts they are added to list.
 
-#### 4. As a wait staff, I need to associate their name and take customers order so they get what they want.
+#### 4. As a Central Communications, I need a racers arrival and departure times from aid-stations so I can keep track of a racers progress.
 
 > #### Task
-> * [ ] Record a customers order
-> * [ ] Input customers name to order
+> * [ ] Record a runners arrival and departure time
+> * [ ] Record a runners arrival to an aid-station
+> * [ ] Update runner page list on times and location
 >
 > #### Acceptance criteria
-> + Once an order is taken and recorded it shows up on current orders list
-> + Customers name shows up on order and reciept
+> + When a runners time is added the app is updated
+> + Main page list of runners updated with new information
 
-#### 5. As a wait staff, I would like to be able to see all orders currently out so I can keep track of what is still needed.
+#### 5. As a Central Communications, I need access to racers no longer in the race so I know not to keep track of their times and know they are not missing or injured.
 
 > #### Task
-> * [ ] See a list of all orders by current customers
-> * [ ] Have tables on monitor display one color for orders in process
+> * [ ] See a list of all runners that have finished the race or dropped.
 >
 > #### Acceptance criteria
-> + when click table show a list of current orders
-> + Show time customer has waited after order is taken
+> + when runnert no longer in race remove runner from active runners.
 
-#### 6. As a wait staff, I need to be able to select a current order by table or name, and add it up so the customer knows what to pay.
+#### 6. As a Central Communications, I need to be able to forecast possible issues with the racers so I can provide quick aid or rescue if needed.
 
 > #### Task
-> * [ ] Select a current order from a list of current orders that creates a total price of order once selected.
-> * [ ] Able to select by table, customers name, or both to access order
+> * [ ] Add information on runners needs
+> * [ ] Alert team for any emergency
 >
 > #### Acceptance criteria
-> + Current order should be listed have the customers name or table or both and have a total
-> + Once table, name, or both are selected the order displays
+> + Able to add notes and share with the team
+> + Once an emergency alert is active team can respond.
 
-#### 7. As a wait staff, I need to be able to take payment from the customer so I can close out the sale of the order.
+#### 7. As an Aid-Station, I need to be able to send a racers arrival and departure time to Central Communications so they know where and what the racers are doing.
 
 > #### Task
-> * [ ] Take the various types of payment from the customer
-> * [ ] Once transaction is successful, payment rendered, have order indicator become green from red.
+> * [ ] Record runners times
+> * [ ] Record the aid-station a runner is at
 > 
 > #### Acceptance criteria
-> + Able to select a type of payment and process that payment
-> + On a successful payment the payment indicator become green.
+> + Once times are entered app is updated
+> + Once location is added app is updated
 
-#### 8. As a wait staff, I would like to provide a receipt to the customer so they have a record of sale if they so desire.
+#### 8. As an Aid-Station I need to be able to provide a racers BiB Number, time of arrival and time of departure, and if they have a pacer so that Central Communications has the appropriate information during the race.
 
 > #### Task
-> * [ ] Provide a receipt for the order that shows a list of items purchased and the costs
-> * [ ] Thank you message on receipt to customer
-> * [ ] Provide a receipt by email or print
+> * [ ] Provide a form to insert and display runners information
 > 
 > #### Acceptance criteria
-> + Mark how receipt was sent by email or print or both
-> + Receipt should have a list of items and price of those items
-> + Thank you message displays on receipt
+> + Runner information once added is updated for team
+
+#### 9.  As a runner, I need to provide information on Shoe Bath so I can support local wildlife and be compliant with race guidelines.
+
+> #### Task
+> * [ ] Show runner has done Shoe Bath
+> 
+> #### Acceptance criteria
+> + Shoe Bath not left empty
+
+#### 10. As a runner, I need to provide my medication requirements, if any, so I can be properly assisted, as needed, during the race.
+
+> #### Task
+> * [ ] Provide a form to insert medical information
+> 
+> #### Acceptance criteria
+> + Medical information not left blank 
+
+#### 11. As a runner, I need to provide my first and last name and BiB Number to the Race Director so I can register for the race.
+
+> #### Task
+> * [ ] Provide a form to insert runners information
+> 
+> #### Acceptance criteria
+> + Runner BiB number not left blank
+
+#### 12. As a runner, I need to provide the location I am staying, shirt size so I can receive my shirt and a way to be reached.
+> #### Task
+> * [ ] Add location of runner for quick communication
+> 
+> #### Acceptance criteria
+> + Be proper address
+
+#### 13. As a runner, I need to provide my emergency contact information in case of emergency.
+
+> #### Task
+> * [ ] Provide a form to insert emergency contact information
+> 
+> #### Acceptance criteria
+> + Emergency contact not left blank
+
+#### 14. As a Family Member, I would like to be able to check in on the progress of the racer I support so I can help or support them in the race.
+
+> #### Task
+> * [ ] Provide a display of selected runners information
+> 
+> #### Acceptance criteria
+> + Runner information displayed
 
 ### Prioritization
-A sale starts with the order onto the creation through consumption and isn't done until payment.  Although an order has to be taken first the creation of the food becomes the most important part of the sale.  Timely preperation and delivery for consumption increases the experience of the product.  Making the payment transaction seamless completes a sale with, hopefully, a raving fan.
+Order taken follows the organic flow of the race.  Race Director ensures that the trail runners are accounted for and all pertinent information is complete.
+
+Central Communications is the heart of the operation.  With the information provided by Race Director Central Communications is able to keep the race orderly, safe, and fun.
+
+Aid stations provide Central Communication real-time information on trail runners.  This allows fast aid and emergency relief to staff, volunteers, and trail runners.  
+
+Runners information provided to Race Director completes the circle (no pun intended) to the operation of the race.  Correct information helps the runners compete and add to the safety and efficiency to the race.
+
+Family members ability to receive information on the runner they support is important and being able to provide such a service to the family members is long overdue.
